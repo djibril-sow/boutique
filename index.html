@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Boutique Landing Page</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS personnalisé -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER / NAVBAR
+    ========================= -->
+    <header>
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+
+                <!-- Logo -->
+                <a class="navbar-brand fw-bold" href="#">
+                    Djibril Shop
+                </a>
+
+                <!-- Bouton mobile -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menu -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#accueil">
+                                Accueil
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#produits">
+                                Produits
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#footer">
+                                Contact
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+
+        <!-- HERO SECTION -->
+        <section id="accueil" class="hero-section text-center text-white">
+
+            <div class="container">
+
+                <h1 class="display-4 fw-bold">
+                    Bienvenue chez Djibril Shop
+                </h1>
+
+                <p class="lead">
+                    Découvrez nos meilleurs produits au meilleur prix.
+                </p>
+
+                <a href="#produits" class="btn btn-warning btn-lg mt-3">
+                    Voir les produits 
+                </a>
+
+            </div>
+
+        </section>
+
+    </header>
+
+    <!-- =========================
+         SECTION PRODUITS
+    ========================= -->
+    <section id="produits" class="products-section py-5">
+
+        <div class="container">
+
+            <!-- Titre -->
+            <h2 class="text-center mb-5 fw-bold">
+                Nos Produits
+            </h2>
+
+            <!-- Grille des produits -->
+            <div class="row g-4">
+
+                <!-- PRODUIT 1 -->
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card product-card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200"
+                            class="card-img-top"
+                            alt="Chaussures">
+
+                        <div class="card-body text-center">
+
+                            <h5 class="card-title">
+                                Sneakers Modernes
+                            </h5>
+
+                            <p class="card-text">
+                                Chaussures élégantes et confortables pour tous les jours.
+                            </p>
+
+                            <button class="btn btn-dark">
+                                Acheter maintenant
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PRODUIT 2 -->
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card product-card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1200"
+                            class="card-img-top"
+                            alt="Montre">
+
+                        <div class="card-body text-center">
+
+                            <h5 class="card-title">
+                                Montre Luxe
+                            </h5>
+
+                            <p class="card-text">
+                                Une montre élégante avec un design moderne et raffiné.
+                            </p>
+
+                            <button class="btn btn-dark">
+                                Acheter maintenant
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PRODUIT 3 -->
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card product-card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1200"
+                            class="card-img-top"
+                            alt="Téléphone">
+
+                        <div class="card-body text-center">
+
+                            <h5 class="card-title">
+                                Smartphone Pro
+                            </h5>
+
+                            <p class="card-text">
+                                Technologie avancée et performance exceptionnelle.
+                            </p>
+
+                            <button class="btn btn-dark">
+                                Acheter maintenant
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PRODUIT 4 -->
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card product-card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=1200"
+                            class="card-img-top"
+                            alt="Casque Audio">
+
+                        <div class="card-body text-center">
+
+                            <h5 class="card-title">
+                                Casque Audio
+                            </h5>
+
+                            <p class="card-text">
+                                Son haute qualité avec réduction de bruit avancée.
+                            </p>
+
+                            <button class="btn btn-dark">
+                                Acheter maintenant
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+    <footer id="footer" class="bg-dark text-white text-center py-4">
+
+        <div class="container">
+
+            <p class="mb-1">
+                © 2026 Djibril Shop - Tous droits réservés
+            </p>
+
+            <p>
+                Email : pieucadt@gmail.com
+            </p>
+            <p>
+                Téléphone : +221703237904
+            </p>
+        <p>
+                Adresse : 13 Rue de Fann, Dakar, Sénégal 
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

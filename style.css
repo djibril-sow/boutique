@@ -1,0 +1,199 @@
+/* =========================
+   FICHIER : style.css
+========================= */
+
+/* =========================
+   STYLE GENERAL
+========================= */
+body {
+    margin: 0;
+    padding: 0;
+
+    font-family: Arial, sans-serif;
+
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero-section {
+
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.6),
+            rgba(0, 0, 0, 0.6)),
+
+        url("https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1600");
+
+    background-size: cover;
+    background-position: center;
+
+    height: 90vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 20px;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero-section p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   SECTION PRODUITS
+========================= */
+.products-section {
+    padding: 60px 0;
+}
+
+/* Carte produit */
+.product-card {
+
+    border: none;
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
+    background-color: white;
+}
+
+/* Animation hover */
+.product-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Images produits */
+.product-card img {
+
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Corps de la carte */
+.card-body {
+    padding: 20px;
+}
+
+/* Titre produit */
+.card-title {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+/* Description */
+.card-text {
+    font-size: 0.95rem;
+    color: #666;
+}
+
+/* Bouton */
+.product-card .btn {
+
+    margin-top: 10px;
+
+    border-radius: 30px;
+
+    padding: 10px 20px;
+
+    transition: background-color 0.3s ease;
+}
+
+/* Hover bouton */
+.product-card .btn:hover {
+    background-color: #ffc107;
+    color: black;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+
+    background-color: #212529;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* Tablettes */
+@media (max-width: 992px) {
+
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-section p {
+        font-size: 1rem;
+    }
+}
+
+/* Mobiles */
+@media (max-width: 768px) {
+
+    .hero-section {
+
+        height: auto;
+
+        padding: 80px 20px;
+    }
+
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    .hero-section p {
+        font-size: 1rem;
+    }
+
+    .product-card img {
+        height: 200px;
+    }
+}
+
+/* Très petits écrans */
+@media (max-width: 480px) {
+
+    .hero-section h1 {
+        font-size: 1.6rem;
+    }
+
+    .hero-section p {
+        font-size: 0.9rem;
+    }
+
+    .product-card img {
+        height: 180px;
+    }
+}
